@@ -1,0 +1,12 @@
+# Folder konfigurasi editor & output
+.vscode/
+output/
+README.md
+
+# File hasil compile / run
+Aplikasi_TB_Sukamaju.exe
+Aplikasi_TB_Sukamaju
+*.exe
+*.out
+*.o
+*.obj
